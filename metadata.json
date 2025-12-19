@@ -1,0 +1,7 @@
+{
+  "name": "BioCLIL SelfAssessment on Digestive System",
+  "description": "An interactive CLIL application for learning the digestive system in English. Listen to descriptions, guess the organs, and self-assess your progress with PDF/TXT exports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
